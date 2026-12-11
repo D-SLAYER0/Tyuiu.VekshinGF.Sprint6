@@ -5,8 +5,13 @@
     <Project Path="Tyuiu.VekshinGF.Sprint6.Task0.V22.Test/Tyuiu.VekshinGF.Sprint6.Task0.V22.Test.csproj" />
   </Folder>
   <Folder Name="/Task1/">
+    <Project Path="Tyuiu.VekshinGF.Sprint6.Task1.V8.Lib/Tyuiu.VekshinGF.Sprint6.Task1.V8.Lib.csproj" />
     <Project Path="Tyuiu.VekshinGF.Sprint6.Task1.V8.Test/Tyuiu.VekshinGF.Sprint6.Task1.V8.Test.csproj" />
     <Project Path="Tyuiu.VekshinGF.Sprint6.Task1.V8/Tyuiu.VekshinGF.Sprint6.Task1.V8.csproj" />
   </Folder>
-  <Project Path="Tyuiu.VekshinGF.Sprint6.Task1.V8.Lib/Tyuiu.VekshinGF.Sprint6.Task1.V8.Lib.csproj" />
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.VekshinGF.Sprint6.Task2.V23.Lib/Tyuiu.VekshinGF.Sprint6.Task2.V23.Lib.csproj" />
+    <Project Path="Tyuiu.VekshinGF.Sprint6.Task2.V23.Test/Tyuiu.VekshinGF.Sprint6.Task2.V23.Test.csproj" />
+    <Project Path="Tyuiu.VekshinGF.Sprint6.Task2.V23/Tyuiu.VekshinGF.Sprint6.Task2.V23.csproj" />
+  </Folder>
 </Solution>
