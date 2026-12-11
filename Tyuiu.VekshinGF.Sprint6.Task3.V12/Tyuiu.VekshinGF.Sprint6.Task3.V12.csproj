@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="winforms.datavisualization" Version="1.10.2" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Tyuiu.VekshinGF.Sprint6.Task3.V12.Lib\Tyuiu.VekshinGF.Sprint6.Task3.V12.Lib.csproj" />
   </ItemGroup>
 
