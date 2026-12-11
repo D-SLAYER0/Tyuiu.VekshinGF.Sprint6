@@ -100,6 +100,7 @@
             buttonResult.TabIndex = 6;
             buttonResult.Text = "Click";
             buttonResult.UseVisualStyleBackColor = true;
+            buttonResult.Click += buttonResult_Click_1;
             // 
             // pictureBox1
             // 

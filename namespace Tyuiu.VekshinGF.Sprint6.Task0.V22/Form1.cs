@@ -19,20 +19,17 @@ namespace namespace_Tyuiu.VekshinGF.Sprint6.Task0.V22
         }
 
         // --- ВОТ ГЛАВНЫЙ МЕТОД, КОТОРЫЙ ВЫПОЛНЯЕТ ВЫЧИСЛЕНИЯ ---
-        private void buttonResult_Click(object sender, EventArgs e)
+        private void buttonResult_Click_1(object sender, EventArgs e)
         {
-            // 1. Создаем экземпляр класса из библиотеки
+
             DataService ds = new DataService();
-
-            // 2. Задаем значение x по условию задачи
-            int x = 2;
-
-            // 3. Вычисляем результат
+            int x = 2; // или берите из поля ввода: int x = Convert.ToInt32(textBoxVarX.Text);
             double result = ds.Calculate(x);
 
-            // 4. Выводим результат в TextBox (округляем до 3 знаков)
-            // Если ваш TextBox называется textBox1, напишите textBox1.Text
+            // ЭТА СТРОКА ОТВЕЧАЕТ ЗА ВЫВОД:
             textBoxResult.Text = result.ToString("0.000");
         }
-    }
+
+       
+        }
 }

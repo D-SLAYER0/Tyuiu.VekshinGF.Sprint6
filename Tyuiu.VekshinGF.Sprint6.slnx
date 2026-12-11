@@ -1,7 +1,12 @@
 <Solution>
   <Folder Name="/Task0/">
+    <Project Path="namespace Tyuiu.VekshinGF.Sprint6.Task0.V22/Tyuiu.VekshinGF.Sprint6.Task0.V22.csproj" />
     <Project Path="Tyuiu.VekshinGF.Sprint6.Task0.V22.Lib/Tyuiu.VekshinGF.Sprint6.Task0.V22.Lib.csproj" />
     <Project Path="Tyuiu.VekshinGF.Sprint6.Task0.V22.Test/Tyuiu.VekshinGF.Sprint6.Task0.V22.Test.csproj" />
   </Folder>
-  <Project Path="namespace Tyuiu.VekshinGF.Sprint6.Task0.V22/Tyuiu.VekshinGF.Sprint6.Task0.V22.csproj" />
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.VekshinGF.Sprint6.Task1.V8.Test/Tyuiu.VekshinGF.Sprint6.Task1.V8.Test.csproj" />
+    <Project Path="Tyuiu.VekshinGF.Sprint6.Task1.V8/Tyuiu.VekshinGF.Sprint6.Task1.V8.csproj" />
+  </Folder>
+  <Project Path="Tyuiu.VekshinGF.Sprint6.Task1.V8.Lib/Tyuiu.VekshinGF.Sprint6.Task1.V8.Lib.csproj" />
 </Solution>
