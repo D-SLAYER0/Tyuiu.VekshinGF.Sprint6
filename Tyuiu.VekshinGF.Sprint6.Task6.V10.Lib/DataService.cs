@@ -19,7 +19,7 @@ namespace Tyuiu.VekshinGF.Sprint6.Task6.V10.Lib
             foreach (string word in words)
             {
                 // Проверяем, содержит ли слово букву 'w' или 'W'
-                if (word.Contains("w") || word.Contains("W"))
+                if (word.Contains("w"))
                 {
                     if (word.Trim().Length > 0)
                     {
